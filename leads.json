@@ -1,0 +1,13 @@
+{
+  "businesses": [
+    {"name": "Golden Fish & Chips", "email": "goldenfish-east@outlook.com", "city": "London", "category": "restaurant", "stage": "contacted", "lastContact": "2026-02-26T21:00:00Z"},
+    {"name": "Lavender Hair & Beauty", "email": "lavenderhair@googlemail.com", "city": "London", "category": "salon", "stage": "interested", "lastContact": "2026-02-26T21:15:00Z"},
+    {"name": "Dave's Plumbing", "email": "davesplumbing@btconnect.com", "city": "London", "category": "trades", "stage": "contacted", "lastContact": "2026-02-26T21:30:00Z"}
+  ],
+  "stats": {
+    "total": 76,
+    "emailsSent": 76,
+    "responses": 0,
+    "revenue": 0
+  }
+}
